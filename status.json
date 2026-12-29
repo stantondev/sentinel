@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T02:33:09Z",
+  "timestamp": "2026-12-29T09:56:33Z",
   "total": 12,
   "passed": 12,
   "failed": 0,
@@ -10,155 +10,155 @@
       "url": "https://api.inkwell.social/health",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 218,
+      "latency_ms": 193,
       "error": null,
       "tags": [
         "api",
         "critical"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell API Deep Health",
       "url": "https://api.inkwell.social/health/deep",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 358,
+      "latency_ms": 227,
       "error": null,
       "tags": [
         "api",
         "deep"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell Web Homepage",
       "url": "https://inkwell.social",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 538,
+      "latency_ms": 305,
       "error": null,
       "tags": [
         "web",
         "critical"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell Web Login",
       "url": "https://inkwell.social/login",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 232,
+      "latency_ms": 58,
       "error": null,
       "tags": [
         "web"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell Web Explore",
       "url": "https://inkwell.social/explore",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 473,
+      "latency_ms": 175,
       "error": null,
       "tags": [
         "web"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell Web Roadmap",
       "url": "https://inkwell.social/roadmap",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 579,
+      "latency_ms": 208,
       "error": null,
       "tags": [
         "web"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell RSS Feed",
       "url": "https://api.inkwell.social/api/users/stanton/feed.xml",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 173,
+      "latency_ms": 47,
       "error": null,
       "tags": [
         "api",
         "federation"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell WebFinger",
       "url": "https://api.inkwell.social/.well-known/webfinger?resource=acct:stanton@inkwell.social",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 148,
+      "latency_ms": 58,
       "error": null,
       "tags": [
         "api",
         "federation"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell AP Actor",
       "url": "https://inkwell.social/users/stanton",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 225,
+      "latency_ms": 82,
       "error": null,
       "tags": [
         "web",
         "federation",
         "critical"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell AP Actor Discoverable",
       "url": "https://inkwell.social/users/stanton",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 171,
+      "latency_ms": 49,
       "error": null,
       "tags": [
         "web",
         "federation"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell Avatar Proxy",
       "url": "https://inkwell.social/api/avatars/stanton",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 404,
+      "latency_ms": 69,
       "error": null,
       "tags": [
         "web",
         "federation",
         "critical"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     },
     {
       "name": "Inkwell WebFinger via Frontend",
       "url": "https://inkwell.social/.well-known/webfinger?resource=acct:stanton@inkwell.social",
       "status": "pass",
       "http_code": 200,
-      "latency_ms": 157,
+      "latency_ms": 87,
       "error": null,
       "tags": [
         "web",
         "federation"
       ],
-      "timestamp": "2026-12-29T02:33:09Z"
+      "timestamp": "2026-12-29T09:56:33Z"
     }
   ]
 }
